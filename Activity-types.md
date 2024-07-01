@@ -1,0 +1,33 @@
+These are all the activity types, that you can track separately in OpenlyActive.
+This list is *heavily* inspired by [All Contributors](https://allcontributors.org)
+
+- Audio
+  - Work on things such as background music, sound effects, voiceover etc. - just any audio that ends up being used in the resulting project itself. (not podcasts about these projects, they are a different category)
+- Bug work (reporting and triaging)
+  - This will be counted as creating, commenting on or closing an issue on a linked software forge
+- Coding
+  - This will be counted as the number of commits from linked software forges
+- Data
+  - Creating and/or compiling datasets used in/with the resulting projects
+- Documentation
+  - Writing wikis, other docs, tutorials and creating video tutorials
+- Design
+  - Designing assets for the project, prototypes of the UI etc. (not designing promotional material)
+- Event work
+  - Organizing events, being inside the projects event booth, promoting it around the event
+- Finding funding
+  - Getting new funding sources for the project (finding more donations, grants etc., not donating ourselves)
+- Infrastructure
+  - Setting up hosted infrastructure for the project, configuring tools such as CI/CD, automated testing (not creating the tests themselves) etc.
+- Mentoring
+  - Mentoring new contributors to the project
+- Promotion
+  - Creating blog posts, videos, podcasts etc. promoting the resulting project (not organizing or promoting at an event)
+- Support
+  - Answering questions from others on forums, other platforms that are officialy a part of the project (its Discord, ...)
+- Security and privacy
+  - Handling security reports, testing, making sure that the project complies with relevant privacy rules (for example GDPR)
+- Translating
+  - Writing new translations to other languages
+- Testing
+  - Doing tests themselves, user testing, ...
